@@ -32,7 +32,8 @@ Welcome to the conway wiki!
 |Conway PR#54|3147|16516|Conor|
 
 ## PSB (860MB)
-|Date/Ver|Parse|Geom|gltf|Note|
+|Date/Ver|Parse|Geom|Share|Note|
 |-|-|-|-|-|
 |Conway PR#54|7420|41899||Conor, crashing on GLB alloc|
 |Conway PR#55|6500|39470||Conor, GLB works!|
+|Conway PR#66||42886|66000|Oct 26 for slides|
