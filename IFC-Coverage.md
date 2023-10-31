@@ -1,3 +1,29 @@
+## Coverage analysis in a file
+```
+> cat model.ifc | grep --color=never -E "(`grep -v \# geom-types.txt | xargs | sed 's/ /|/g'`)" | /usr/bin/sed -E 's/.*(IFC[A-Z]+).*/\1/g' | sort | uniq -c | sort -rn
+991822 IFCPOLYLOOP
+990794 IFCFACEOUTERBOUND
+990794 IFCFACE
+...
+    55 IFCCOLOURRGB
+    49 IFCCOMPOSITECURVE
+    41 IFCMATERIALLAYERSET
+    10 IFCCIRCLEPROFILEDEF
+     1 IFCARBITRARYPROFILEDEFWITHVOIDS
+```
+
+With a geom-types.txt file based on the coverage below, but setup in this format:
+```
+IFCPLANE
+#IFCBSPLINESURFACE
+#IFCBSPLINESURFACEWITHKNOTS
+#IFCRATIONALBSPLINESURFACEWITHKNOTS
+IFCAXIS2PLACEMENT2D
+IFCCARTESIANTRANSFORMATIONOPERATOR2D
+IFCCARTESIANTRANSFORMATIONOPERATOR2DNONUNIFORM
+IFCPOLYLINE
+```
+
 ## IFCjs web-ifc@0.0.44 Coverage Parity
 ### 79.56% Complete (74/93)
 
