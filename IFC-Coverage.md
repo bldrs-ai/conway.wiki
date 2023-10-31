@@ -12,6 +12,29 @@
      1 IFCARBITRARYPROFILEDEFWITHVOIDS
 ```
 
+## Computing % makeup
+Run this twice, replacing `tot=1` with last line of first run
+```
+> cat model-type-counts.txt | awk 'BEGIN{x=0;tot=1} ; //{x+=$1;print x/tot" "$2} ; END{print x}'
+...
+3357336 IFCCIRCLEPROFILEDEF
+3357337 IFCARBITRARYPROFILEDEFWITHVOIDS
+3357337
+> cat model-type-counts.txt | awk 'BEGIN{x=0;tot=3357337} ; //{x+=$1;print x/tot" "$2} ; END{print x}'
+0.295419 IFCPOLYLOOP
+0.590532 IFCFACEOUTERBOUND
+0.885645 IFCFACE
+0.908346 IFCFACETEDBREP
+0.931046 IFCCLOSEDSHELL
+...
+0.99997 IFCCOLOURRGB
+0.999985 IFCCOMPOSITECURVE
+0.999997 IFCMATERIALLAYERSET
+1 IFCCIRCLEPROFILEDEF
+1 IFCARBITRARYPROFILEDEFWITHVOIDS
+3357337
+```
+
 With a geom-types.txt file based on the coverage below, but setup in this format:
 ```
 IFCPLANE
