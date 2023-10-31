@@ -15,26 +15,23 @@
 ## Computing % makeup
 Run this twice, replacing `tot=1` with last line of first run
 ```
-> cat model-type-counts.txt | awk 'BEGIN{x=0;tot=1;print "#count % type"} ; //{x+=$1;printf("%d %.2f%% %s\n", $1, x/tot * 100, $2)} ; END{print x}'
+> cat model-type-counts.txt | awk 'BEGIN{x=0;tot=1;print "#count % %cumulative type"} ; //{x+=$1;printf("%d %.2f%% %.2f%% %s\n", $1, $1/tot * 100, x/tot * 100, $2)} ; END{print x}'
 ...
-49 335728500.00% IFCCOMPOSITECURVE
-41 335732600.00% IFCMATERIALLAYERSET
 10 335733600.00% IFCCIRCLEPROFILEDEF
 1 335733700.00% IFCARBITRARYPROFILEDEFWITHVOIDS
 3357337
-> cat model-type-counts.txt | awk 'BEGIN{x=0;tot=3357337;print "#count % type"} ; //{x+=$1;printf("%d %.2f%% %s\n", $1, x/tot * 100, $2)} ; END{print x}'
-#count % type
-991822 29.54% IFCPOLYLOOP
-990794 59.05% IFCFACEOUTERBOUND
-990794 88.56% IFCFACE
-76212 90.83% IFCFACETEDBREP
-76212 93.10% IFCCLOSEDSHELL
-66467 95.08% IFCBOOLEANRESULT
+> cat model-type-counts.txt | awk 'BEGIN{x=0;tot=1;print "#count % %cumulative type"} ; //{x+=$1;printf("%d %.2f%% %.2f%% %s\n", $1, $1/tot * 100, x/tot * 100, $2)} ; END{print x}'
+#count % %cumulative type
+991822 29.54% 29.54% IFCPOLYLOOP
+990794 29.51% 59.05% IFCFACEOUTERBOUND
+990794 29.51% 88.56% IFCFACE
+76212 2.27% 90.83% IFCFACETEDBREP
+76212 2.27% 93.10% IFCCLOSEDSHELL
+66467 1.98% 95.08% IFCBOOLEANRESULT
 ...
-49 100.00% IFCCOMPOSITECURVE
-41 100.00% IFCMATERIALLAYERSET
-10 100.00% IFCCIRCLEPROFILEDEF
-1 100.00% IFCARBITRARYPROFILEDEFWITHVOIDS
+41 0.00% 100.00% IFCMATERIALLAYERSET
+10 0.00% 100.00% IFCCIRCLEPROFILEDEF
+1 0.00% 100.00% IFCARBITRARYPROFILEDEFWITHVOIDS
 3357337
 ```
 
