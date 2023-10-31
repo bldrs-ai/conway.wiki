@@ -15,12 +15,12 @@
 ## Computing % makeup
 Run this twice, replacing `tot=1` with last line of first run
 ```
-> cat model-type-counts.txt | awk 'BEGIN{x=0;tot=1} ; //{x+=$1;print x/tot" "$2} ; END{print x}'
+> cat model-type-counts.txt | awk 'BEGIN{x=0;tot=1;print "#count % type"} ; //{x+=$1;printf("%d %.2f%% %s\n", $1, x/tot * 100, $2)} ; END{print x}'
 ...
 3357336 IFCCIRCLEPROFILEDEF
 3357337 IFCARBITRARYPROFILEDEFWITHVOIDS
 3357337
-> cat model-type-counts.txt | awk 'BEGIN{x=0;tot=3357337} ; //{x+=$1;print x/tot" "$2} ; END{print x}'
+> cat model-type-counts.txt | awk 'BEGIN{x=0;tot=3357337;print "#count % type"} ; //{x+=$1;printf("%d %.2f%% %s\n", $1, x/tot * 100, $2)} ; END{print x}'
 0.295419 IFCPOLYLOOP
 0.590532 IFCFACEOUTERBOUND
 0.885645 IFCFACE
