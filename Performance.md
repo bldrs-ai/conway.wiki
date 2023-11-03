@@ -35,3 +35,4 @@
 |Conway PR#54|7420|41899||Conor, crashing on GLB alloc|
 |Conway PR#55|6500|39470||Conor, GLB works!|
 |Conway PR#66||42886|66000|Oct 26 for slides|
+|Conway PR#73||68189|115000|rc1 for share; major performance regression|
