@@ -37,7 +37,7 @@ Run this twice, replacing `tot=1` with last line of first run
 
 ## Misc types
 - IFCRELAGGREGATES
-- IFCBOOLEANRESULT: .INTERSECTION., .UNION.
+- IFCBOOLEANRESULT: .INTERSECTION., .UNION. (low prio, only a few results: https://github.com/search?q=path%3A*.ifc+IFCBOOLEANRESULT+.UNION.&type=code)
 - IfcExtrudedAreaSolidTapered, doesn't fail check bc doing instanceof IfcExtrudedAreaSolid, which is true
 
 ## Geom types
