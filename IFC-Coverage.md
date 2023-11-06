@@ -35,6 +35,12 @@ Run this twice, replacing `tot=1` with last line of first run
 3357337
 ```
 
+## Misc types
+- IFCRELAGGREGATES
+- IFCBOOLEANRESULT: .INTERSECTION., .UNION.
+- IfcExtrudedAreaSolidTapered, doesn't fail check bc doing instanceof IfcExtrudedAreaSolid, which is true
+
+## Geom types
 With a geom-types.txt file based on the coverage below, but setup in this format:
 ```
 IFCPLANE
