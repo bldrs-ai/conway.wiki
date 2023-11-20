@@ -45,8 +45,8 @@ Looks promising, but until we see performance it's not worth the required condit
 |Date/Ver|Parse|Geom|Share/End-to-End|Note|
 |-|-|-|-|-|
 |BIMCollab|-|-|13000|8 threads, 65% cpu, 2.5->1.4GB|
-|web-ifc@0.0.44(?)|-|-|22000|-|
-|web-ifc@0.0.34|-|-|25000|-|
-|node 0.1.395|5368|24852|-|GLB crash|
+|demo web-ifc@0.0.44(?)|-|-|22000|-|
+|Share web-ifc@0.0.34|-|-|25000|-|
+|node 16.20.2 0.1.395|5368|24852|-|GLB crash|
 |Share 0.1.395|-|26148|53000|200-400% cpu, weird.  Chrome helper 5.3GB, GPU2.1GB|
 |OpenIFCViewer|-|-|82000|25 threads, 100% cpu, 10.8 GB RAM|
