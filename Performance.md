@@ -41,3 +41,12 @@ Looks promising, but until we see performance it's not worth the required condit
 |Conway PR#55|6500|39470||Conor, GLB works!|
 |Conway PR#66||42886|66000|Oct 26 for slides|
 |Conway PR#73||41066|66000|rc1 for share; Nick's specs.|
+### Ryuga Autodesk_Hospital_Metric_Architectural_Central.ifc (530 MB)
+|Date/Ver|Parse|Geom|Share/End-to-End|Note|
+|-|-|-|-|-|
+|BIMCollab|-|-|13000|8 threads, 65% cpu, 2.5->1.4GB|
+|web-ifc@0.0.44(?)|-|-|22000|-|
+|web-ifc@0.0.34|-|-|25000|-|
+|node 0.1.395|5368|24852|-|GLB crash|
+|Share 0.1.395|-|26148|53000|200-400% cpu, weird.  Chrome helper 5.3GB, GPU2.1GB|
+|OpenIFCViewer|-|-|82000|25 threads, 100% cpu, 10.8 GB RAM|
