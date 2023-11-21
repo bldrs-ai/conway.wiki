@@ -41,6 +41,7 @@ Looks promising, but until we see performance it's not worth the required condit
 |Conway PR#55|6500|39470||Conor, GLB works!|
 |Conway PR#66||42886|66000|Oct 26 for slides|
 |Conway PR#73||41066|66000|rc1 for share; Nick's specs.|
+|Conway PR#90||36050|58000|Nick's Specs - Nov 21|
 ### Ryuga Autodesk_Hospital_Metric_Architectural_Central.ifc (530 MB)
 |Date/Ver|Parse|Geom|Share/End-to-End|Note|
 |-|-|-|-|-|
