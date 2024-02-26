@@ -1,3 +1,12 @@
+# Summary
+
+Conway generates code bindings for the entire IFC 4.x specs, of 1000+ types.
+
+Approximately 10%+ of those 1k+ types have geometry representations.  Of those web-ifc supported 93 when conway forked from web-ifc in early 2023.
+
+Conway has since rewritten about 80% (Q1 2024) of those types with our new high-performance approach, with work continuing on less common types as we encounter them in production.
+
+
 ## Coverage analysis in a file
 ```
 > cat model.ifc | grep --color=never -E "(`grep -v \# geom-types.txt | xargs | sed 's/ /|/g'`)" | /usr/bin/sed -E 's/.*(IFC[A-Z]+).*/\1/g' | sort | uniq -c | sort -rn
