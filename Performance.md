@@ -15,6 +15,7 @@ Looks promising, but until we see performance it's not worth the required condit
 |Share web-ifc v0.0.34|1000|1000|Pablo's|
 |Conway commit#230 ([eef3da2](https://github.com/bldrs-ai/conway/commit/eef3da2a21e84215bf64719999458a896a83be6e))|240|1069|Pablo's|
 |Conway PR#54|101|339|Conor|
+|5/28/24|87|722|Nick's|
 ### Schependomlaan
 |Date/Ver|Parse|Geom|Note|
 |-|-|-|-|
@@ -22,6 +23,7 @@ Looks promising, but until we see performance it's not worth the required condit
 |Conway PR#54|528|1455|Conor|
 |Share web-ifc v0.0.34|-|6000|Pablo's|
 |web-ifc v0.0.44|-|3000|Pablo's|
+|5/28/24|658|1786|Nick's|
 ## Turmfalke (255MB)
 |Date/Ver|Parse|Geom|Note|
 |-|-|-|-|
