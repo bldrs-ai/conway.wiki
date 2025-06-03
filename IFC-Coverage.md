@@ -7,7 +7,7 @@ Approximately 10%+ of those 1k+ types have geometry representations.  Of those w
 Conway has since rewritten about 80% (Q1 2024) of those types with our new high-performance approach, with work continuing on less common types as we encounter them in production.
 
 ## geom-types.txt
-List of supported and unsupported types: https://github.com/bldrs-ai/test-models/blob/main/ifc/geom-types.txt
+List of supported and unsupported types in this dir: https://github.com/bldrs-ai/test-models/blob/main/ifc/scripts
 
 ## Coverage analysis in a file
 ```
